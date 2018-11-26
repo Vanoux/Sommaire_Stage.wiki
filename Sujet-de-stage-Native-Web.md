@@ -1,6 +1,7 @@
 ## Sujet du stage Native Web
 
-**Refonte d’un site vitrine en site dynamique sous Symfony 3.4**
+**Refonte d’un site vitrine en site dynamique sous Symfony 3.4** 
+  [Site à refondre pendant le stage](https://sophrologue-labat.fr/index.html)
 
 Pour ce projet, je commencerais par rencontrer le client et faire le point avec lui concernant ses besoins.
 
