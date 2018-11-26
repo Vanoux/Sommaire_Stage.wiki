@@ -35,5 +35,5 @@
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
 
 ### 8. Élaborer et mettre en œuvre des composants dans une application de gestion de contenu ou e-commerce
-- Mettre en place un dashboard où sera consultable les statistiques de Google Analytics 
+- Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
 - Mettre en place Google Analytics
