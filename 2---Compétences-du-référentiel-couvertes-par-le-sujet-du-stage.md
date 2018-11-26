@@ -1,5 +1,3 @@
-# Compétences du référentiel couvertes par le sujet de stage
-
 ## 1 Développer la partie front-end d’une application web ou web mobile en intégrant les recommandations de sécurité
 
 ### 1. Maquetter une application
