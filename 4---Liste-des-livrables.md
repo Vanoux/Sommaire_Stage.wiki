@@ -1,3 +1,4 @@
+Voir https://github.com/Vanoux/Sommaire_Stage/wiki/0---Home-Stage-Native-web
 * Kanban ?
 * Journal de bord ?
 * Repo github
