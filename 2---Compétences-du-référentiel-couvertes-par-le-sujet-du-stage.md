@@ -5,6 +5,7 @@
 ### 1. Maquetter une application
 - Maquetter avec Adobe PhotoShop (Ce servir du design actuel et lui redonner une jeunesse)
 - _Maquetter la base de donnée et les cas d'utilisation_ 
+- _Cahier des Charges_ ?
 
 ### 2. Réaliser une interface utilisateur web statique et adaptable
 - Le site devra être responsive
@@ -26,6 +27,8 @@
 
 ### 6. Développer les composants d’accès aux données
 - Mettre en place les Controllers Symfony permettant l’ajout, l’édition et la suppression des articles en base de données
+- Mettre en place les Controllers Symfony permettant la modification du mot de passe des utilisateurs
+
 
 ### 7. Développer la partie back-end d’une application web ou web mobile
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
