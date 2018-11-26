@@ -1,5 +1,5 @@
 # Techno utilisées
-## Symfony 3.4 (Pour la Refonte d’un site vitrine en site dynamique)
+## Symfony 3.4 _(Pour la Refonte d’un site vitrine en site dynamique)_
 
 ### Maquettes 
 - Adobe Photoshop
