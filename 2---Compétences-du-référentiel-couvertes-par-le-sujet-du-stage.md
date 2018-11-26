@@ -16,7 +16,8 @@
 - Prévoir l’intégration d’un block « partenaires »
 
 ### 4. Réaliser une interface utilisateur avec une solution de gestion de contenu ou e-commerce
-- Mettre en place une interface de gestion de contenu pour que le client puisse ajouter de façon dynamique du contenu. - Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
+- Mettre en place une interface de gestion de contenu pour le client (ajouter de façon dynamique du contenu). 
+- Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
 
 
 
