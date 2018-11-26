@@ -16,9 +16,6 @@
 - Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
 - Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
 
-### 4. Réaliser une interface utilisateur avec une solution de gestion de contenu ou e-commerce
-PAS de CMS
-
 
 ## 2 Développer la partie back-end d’une application web ou web mobile en intégrant les recommandations de sécurité
 
@@ -35,5 +32,3 @@ PAS de CMS
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
 - Mettre en place Google Analytics ?
 
-### 8. Élaborer et mettre en œuvre des composants dans une application de gestion de contenu ou e-commerce
-PAS de CMS
