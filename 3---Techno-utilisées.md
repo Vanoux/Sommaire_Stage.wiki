@@ -3,11 +3,11 @@
 
 ### Maquettes 
 - Adobe Photoshop
-- _Outils pour les maquettes de la base de données_
+- _Outils pour les maquettes de la base de données / diagramme Cas utilisation , de classe... (Workbench, LucidChart..?)_
 
 ### Front
 - Html 
-- CSS (Bootstrap ?)
+- CSS ( _Bootstrap / Materialize ?_ )
 - Javascript
 
 ### Back
