@@ -14,11 +14,12 @@
 - Mettre en place un blog avec des articles et contenu qui pourront être ajouté de façon dynamique par le client.
 - Les articles du blog pourront être partagés sur Facebook, Linkedin , Instagram et Twitter
 - Prévoir l’intégration d’un block « partenaires »
-
-### 4. Réaliser une interface utilisateur avec une solution de gestion de contenu ou e-commerce
 - Mettre en place une interface de gestion de contenu pour le client (ajouter de façon dynamique du contenu). 
 - Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
+- Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
 
+### 4. Réaliser une interface utilisateur avec une solution de gestion de contenu ou e-commerce
+PAS de CMS
 
 
 ## 2 Développer la partie back-end d’une application web ou web mobile en intégrant les recommandations de sécurité
@@ -33,7 +34,7 @@
 
 ### 7. Développer la partie back-end d’une application web ou web mobile
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
+- Mettre en place Google Analytics ?
 
 ### 8. Élaborer et mettre en œuvre des composants dans une application de gestion de contenu ou e-commerce
-- Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
-- Mettre en place Google Analytics
+PAS de CMS
