@@ -6,3 +6,4 @@ Dresser la liste des livrables. Pour cela, bien potasser le RC et le REAC.
 
 Potasser les technos qui seront utilisées pendant le stage.
 ### Entreprise de stage : Native Web
+- dates : du 10 décembre 2018 au 22 février 2019
