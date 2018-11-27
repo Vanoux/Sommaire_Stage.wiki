@@ -32,7 +32,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
   - Partie Back-end du site 
 
-- **3.3** Présentation du jeu d’essai élaboré par le candidat de la fonctionnalité la plus représentative (données en entrée, données attendues, données obtenues) ???? KESAKO ???
+- **3.3** Présentation du jeu d’essai élaboré par le candidat de la fonctionnalité la plus représentative (données en entrée, données attendues, données obtenues) ???? TESTS  ???
 
 
 ### 4. Sécurité et Veille 
