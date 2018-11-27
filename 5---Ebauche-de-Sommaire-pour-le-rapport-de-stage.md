@@ -10,16 +10,42 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
     - Le sujet
     - Les besoins du client
-    - Les technos utilisées
 
-4. Conception / Réalisation du site
+### 2. Conception / Réalisation du site
+
+- Cahier des charges (expression des besoins ou spécifications fonctionnelles du projet)
+- Wireframes _( Sur la base du design actuel et lui redonner une jeunesse )_
+- Maquetter la base de donnée / diagramme de classe et les cas d'utilisation
+- Les technos utilisées
    
-   4.1 Partie front-end du site
+### 3. Réalisation & Spécification technique du site
 
-   4.2 Partie Back-end du site
+- Spécifications techniques du projet, élaborées par le candidat, _( y compris pour la sécurité et le web mobile )_ pour :
 
-5. Conclusion
+  - Partie Front-end du site
 
-6. Références
+  - Partie Back-end du site 
 
-7. Annexes
+- Réalisations du candidat comportant les extraits de code les plus significatifs et en les argumentant, _( y compris pour la sécurité et le web mobile )_ pour : 
+
+  - Partie Front-end du site
+
+  - Partie Back-end du site 
+
+- Présentation du jeu d’essai élaboré par le candidat de la fonctionnalité la plus représentative (données en entrée, données attendues, données obtenues) ???? KESAKO ???
+
+
+### 4. Sécurité et Veille 
+  - Description de la veille, effectuée durant le projet, sur les vulnérabilités de sécurité
+
+### 5. Description d'une recherche sur un site anglophone
+
+ - Situation de travail ayant nécessité une recherche, effectuée par le candidat durant le projet, à partir de site anglophone
+
+ - Extrait du site anglophone, utilisé dans le cadre de la recherche décrite précédemment, accompagné de la traduction en français effectuée par le candidat sans traducteur automatique (environ 750 signes).
+
+### 6. Conclusion
+
+### 7. Références
+
+### 8. Annexes
