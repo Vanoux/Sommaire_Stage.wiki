@@ -18,7 +18,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 - **2.3** Maquetter la base de donnée / diagramme de classe et les cas d'utilisation
 - **2.4** Les technos utilisées : [Techno utilisées](https://github.com/Vanoux/Sommaire_Stage/wiki/5-Techno-utilis%C3%A9es)
    
-### 3. Réalisation & Spécification technique du site
+### 3.  Spécification technique & Réalisation du site
 
 - **3.1** Spécifications techniques du projet, élaborées par le candidat, _( y compris pour la sécurité et le web mobile )_ pour :
 
