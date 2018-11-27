@@ -20,12 +20,12 @@
 ## 2 Développer la partie back-end d’une application web ou web mobile en intégrant les recommandations de sécurité
 
 ### 5. Créer une base de données
-- Mettre en place une base de donnée pour stocker les utilisateurs et les articles du site + _ADMIN ?_
+- Mettre en place une base de donnée pour stocker les utilisateurs et les articles du site (+ _ADMIN ?_)
 
 ### 6. Développer les composants d’accès aux données
 - Mettre en place les Controllers Symfony permettant l’ajout, l’édition et la suppression des articles en base de données
 - Mettre en place les Controllers Symfony permettant la modification du mot de passe et l'identifiant des utilisateurs en base de données
-- _Mettre en place les Controllers Symfony permettant la modification du mot de passe et l'identifiant de l'admin + Ajout / édition / suppression des articles sur le site ?_
+- ( _Mettre en place les Controllers Symfony permettant la modification du mot de passe et l'identifiant de l'admin ?_ )
 
 
 ### 7. Développer la partie back-end d’une application web ou web mobile
