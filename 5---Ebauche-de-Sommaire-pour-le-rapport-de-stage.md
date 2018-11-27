@@ -1,16 +1,16 @@
 ## Ceci est une ébauche du sommaire pour le stage
 
-1. Intro
+### 1. Intro
 
-2. Présentation de l'entreprise
-   - L'équipe / lieu... 
-   - Ressources fournies par l'entreprise 
-   - Contraintes
+Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 à 250 mots, ou environ 1200 caractères espaces non compris :
 
-3. Présentation du sujet de stage
-   - Le sujet
-   - Les besoins du client
-   - Les technos utilisées
+- Liste des compétences du référentiel qui sont couvertes par le projet
+- Présentation de l'entreprise (L'équipe / Lieu / Ressources fournies par l'entreprise ou Contraintes...)
+- Présentation du sujet de stage: 
+
+    - Le sujet
+    - Les besoins du client
+    - Les technos utilisées
 
 4. Conception / Réalisation du site
    
