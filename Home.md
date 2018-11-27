@@ -1,14 +1,18 @@
-### Entreprise de stage : Native Web
-Dates : du 10 décembre 2018 au 22 février 2019
+## Stage Développeuse web fullstack : refonte d'un site  
 
-Lieu : Sauveterre de Comminges / Saint Gaudens
+Entreprise de stage : Native Web ( Agence de communication et développement web )
 
 Responsables : Jérémy et Jordan Piccoli
 
-Société : Native Web, Agence de communication et développement web
+Dates : du 10 décembre 2018 au 22 février 2019
+
+Lieu : Sauveterre de Comminges du lundi au jeudi / Saint Gaudens le vendredi
+
+Objectifs : Refonte sous Symfony d'un site web statique en site dynamique avec BDD. Création d'un blog et d'une connexion ainsi que d'une interface administrateur pour que le client puisse gérer ses articles de blog, consulter les statistiques de Google analytics et modifier ses informations de connexion.
 
 
 ***
+### Préparation au stage
 
     - Rédiger une note détaillant le plus possible sujet de stage, mis en parallèle avec les compétences du référentiel.
 
