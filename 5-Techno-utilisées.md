@@ -6,7 +6,7 @@
 - Workbench, LucidChart..? _Outils pour les maquettes de la base de données / diagramme Cas utilisation , de classe..._
 
 ### Front
-- Html
+- Html5
 - Template Twig Symfony 
 - Bootstrap ou Materialize ? (CSS) 
 - Javascript
