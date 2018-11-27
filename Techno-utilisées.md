@@ -1,5 +1,5 @@
 # Techno utilisées
-## PHP Symfony 3.4 ou 4 _(Pour la Refonte d’un site vitrine en site dynamique)_
+## PHP Symfony 3.4 ou 4
 
 ### Maquettes 
 - Adobe Photoshop ou autres outils tel que MarvelApp / Figma ... _Pour les wireframes_
