@@ -2,7 +2,7 @@
 
 ### 1. Maquetter une application
 - Maquetter avec Adobe PhotoShop (Ce servir du design actuel et lui redonner une jeunesse) => autres choix : Figma / MarvelApp ...
-- _Maquetter la base de donnée et les cas d'utilisation_ 
+- _Maquetter la base de donnée / diagramme de classe et les cas d'utilisation_ 
 - _Cahier des Charges, expression des besoins, ou spécifications fonctionnelles du projet_ ?
 
 ### 2. Réaliser une interface utilisateur web statique et adaptable
