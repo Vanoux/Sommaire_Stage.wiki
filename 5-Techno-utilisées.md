@@ -2,8 +2,9 @@
 ## PHP Symfony 3.4 ou 4
 
 ### Maquettes 
-- Adobe Photoshop ou autres outils tel que MarvelApp / Figma ... _Pour les wireframes_
-- Workbench, LucidChart..? _Outils pour les maquettes de la base de données / diagramme Cas utilisation , de classe..._
+- Adobe Photoshop ou autres outils tel que MarvelApp / Figma ...  (_Pour les wireframes_)
+- LucidChart  (_Pour les diagrammes de cas d'utilisations , de classe..._)
+- Workbench  (_Pour la modélisation de la BDD_)
 
 ### Front
 - Html5
