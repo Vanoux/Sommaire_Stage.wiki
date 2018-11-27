@@ -8,7 +8,10 @@ Dates : du 10 décembre 2018 au 22 février 2019
 
 Lieu : Sauveterre de Comminges du lundi au jeudi / Saint Gaudens le vendredi
 
-Objectifs : Refonte sous Symfony d'un site web statique en site dynamique avec BDD. Création d'un blog et d'une connexion ainsi que d'une interface administrateur pour que le client puisse gérer ses articles de blog, consulter les statistiques de Google analytics et modifier ses informations de connexion.
+Objectifs : Refonte sous Symfony d'un site web statique en site dynamique avec BDD. 
+ [Site à refondre pendant le stage](https://sophrologue-labat.fr/index.html)
+
+Création d'un blog et d'une connexion ainsi que d'une interface administrateur pour que le client puisse gérer ses articles de blog, consulter les statistiques de Google analytics et modifier ses informations de connexion.
 
 
 ***
