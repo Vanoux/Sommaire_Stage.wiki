@@ -7,3 +7,5 @@
 * Script de création de BDD + jeux de données
 * Version en ligne ou prototype
 * Rapport de stage 
+
+### Livrable pour le stage
