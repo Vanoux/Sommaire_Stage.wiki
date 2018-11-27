@@ -1,15 +1,17 @@
 # Techno utilisées
-## Symfony 3.4 _(Pour la Refonte d’un site vitrine en site dynamique)_
+## PHP Symfony 3.4 ou 4 _(Pour la Refonte d’un site vitrine en site dynamique)_
 
 ### Maquettes 
-- Adobe Photoshop
-- _Outils pour les maquettes de la base de données / diagramme Cas utilisation , de classe... (Workbench, LucidChart..?)_
+- Adobe Photoshop ou autres outils tel que MarvelApp / Figma ...
+- Workbench, LucidChart..? _Outils pour les maquettes de la base de données / diagramme Cas utilisation , de classe..._
 
 ### Front
-- Html 
-- CSS ( _Bootstrap / Materialize ?_ )
+- Html
+- Template Twig Symfony 
+- Bootstrap ou Materialize ? (CSS) 
 - Javascript
 
 ### Back
 - MySql
-- Google Analytics
+- Doctrine ORM Symfony
+- Google Analytics ?
