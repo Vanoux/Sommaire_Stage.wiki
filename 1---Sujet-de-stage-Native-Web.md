@@ -41,6 +41,10 @@ Faire en sorte à ce que le site soit sécurisé. (ex : un utilisateur non conne
 ***
 **Bonus :**
 
+Participation à un projet utilisant **Prestashop**
+
+ET / OU  
+
 Création d’une application mobile sous le **framework Ionic**.
 
 Si j'ai bien avancé sur le premier projet et que je le termine avant la fin de mon stage, je verrai la création d’une application mobile pour le compte d’une association, sous le framework Ionic.
