@@ -3,7 +3,7 @@
 ### 1. Intro
 
 Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 à 250 mots, ou environ 1200 caractères espaces non compris :
-- **1.1** Liste des compétences du référentiel qui sont couvertes par le projet : [Compétences REAC couvertes par le projet](https://github.com/Vanoux/Sommaire_Stage/wiki/2---Comp%C3%A9tences-du-r%C3%A9f%C3%A9rentiel-REAC-couvertes-par-le-sujet-du-stage)
+- **1.1** Liste des compétences du référentiel qui sont couvertes par le projet : [Compétences REAC couvertes par le projet](https://github.com/Vanoux/Sommaire_Stage/wiki/1-Comp%C3%A9tences-du-r%C3%A9f%C3%A9rentiel-REAC-couvertes-par-le-sujet-du-stage)
 - **1.2** Présentation de l'entreprise (L'équipe / Lieu / Ressources fournies par l'entreprise ou Contraintes...) https://github.com/Vanoux/Sommaire_Stage/wiki
 - **1.3** Présentation du sujet de stage: 
 
