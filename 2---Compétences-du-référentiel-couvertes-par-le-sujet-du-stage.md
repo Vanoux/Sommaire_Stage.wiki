@@ -1,7 +1,7 @@
 ## 1 Développer la partie front-end d’une application web ou web mobile en intégrant les recommandations de sécurité
 
 ### 1. Maquetter une application
-- Maquetter avec Adobe PhotoShop (Ce servir du design actuel et lui redonner une jeunesse) => autres choix : Figma / MarvelApp / Bubbleio...
+- Maquetter avec Adobe PhotoShop (Ce servir du design actuel et lui redonner une jeunesse) => autres choix : Figma / MarvelApp ...
 - _Maquetter la base de donnée et les cas d'utilisation_ 
 - _Cahier des Charges, expression des besoins, ou spécifications fonctionnelles du projet_ ?
 
