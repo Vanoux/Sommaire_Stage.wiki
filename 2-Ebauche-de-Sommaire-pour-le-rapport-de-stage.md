@@ -13,7 +13,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
 ### 2. Conception du site
 
-- **2.1** Cahier des charges (Expression des besoins ou spécifications fonctionnelles du projet vue avec le client)
+- **2.1** Cahier des charges (Expression des besoins ou spécifications fonctionnelles du projet vu avec le client)
 - **2.2** Wireframes _( Sur la base du design actuel et lui redonner une jeunesse )_
 - **2.3** Maquetter la base de donnée / diagramme de classe et les cas d'utilisation
 - **2.4** Les technos utilisées : [Techno utilisées](https://github.com/Vanoux/Sommaire_Stage/wiki/5-Techno-utilis%C3%A9es)
