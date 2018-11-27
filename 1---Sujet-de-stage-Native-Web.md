@@ -5,7 +5,12 @@
 
 Pour ce projet, je commencerais par rencontrer le client et faire le point avec lui concernant ses besoins.
 
-Les missions qui me seront confiées :
+Les missions qui me seront confiées : 
+
+** Conception ** : 
+- Cahier des charges
+- Wireframes 
+- Diagrammes UML / BDD
 
 **Front** : 
 
