@@ -38,12 +38,12 @@ Les missions qui me seront confiées :
 Faire en sorte à ce que le site soit sécurisé. (ex : un utilisateur non connecté ne doit pas pouvoir accéder au contenu d’administration)
 
 
+***
+**Bonus :**
 
-**Bonus** : 
+Création d’une application mobile sous le **framework Ionic**.
 
-Création d’une application mobile sous le framework ionic.
-
-Si j'ai bien avancé sur le premier projet et que je le termine avant la fin de mon stage, je verrai la création d’une application mobile pour le compte d’une association, sous le framework ionic. 
+Si j'ai bien avancé sur le premier projet et que je le termine avant la fin de mon stage, je verrai la création d’une application mobile pour le compte d’une association, sous le framework Ionic.
 
 L’application permettra la création d’évènement et d’utilisateur et enverra des notifications push lorsqu’un nouvel événement sera publié.
 
