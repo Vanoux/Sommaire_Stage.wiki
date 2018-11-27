@@ -15,24 +15,35 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
 - **2.1** Cahier des charges (Expression des besoins ou spécifications fonctionnelles du projet vu avec le client)
 - **2.2** Wireframes _( Sur la base du design actuel et lui redonner une jeunesse )_
-- **2.3** Maquetter la base de donnée / diagramme de classe et les cas d'utilisation
-- **2.4** Les technos utilisées : [Techno utilisées](https://github.com/Vanoux/Sommaire_Stage/wiki/5-Techno-utilis%C3%A9es)
+- **2.3** Diagrammes des cas d'utilisation et de classe
+- **2.4** Modélisation de la base de donnée
+- **2.5** Les technos utilisées : [Techno utilisées](https://github.com/Vanoux/Sommaire_Stage/wiki/5-Techno-utilis%C3%A9es)
    
 ### 3.  Spécification technique & Réalisation du site
 
 - **3.1** Spécifications techniques du projet, élaborées par le candidat, _( y compris pour la sécurité et le web mobile )_ pour :
 
   - Partie Front-end du site
+    - Création d'une interface dynamique en accord avec le cahier des charges / la conception 
+    - Choix du design respecté et responsive mobile
+    - Sécurité et bonne pratiques mis en place
 
   - Partie Back-end du site 
+    - Création de la base de donnée
+    - Développer les Composants d’accès aux données
+    - les composants d’accès aux données suivent des règles de sécurités fonctionnelles.
 
 - **3.2** Réalisations du candidat comportant les extraits de code les plus significatifs et en les argumentant, _( y compris pour la sécurité et le web mobile )_ pour : 
 
   - Partie Front-end du site
+    - Extrait de code avec commentaires / Css Responsive / Sécurité / Bonne pratiques
 
   - Partie Back-end du site 
+    - Extrait Base de donnée / Composant d'accès aux données / Sécurité respectée
+  
 
 - **3.3** Présentation du jeu d’essai élaboré par le candidat de la fonctionnalité la plus représentative (données en entrée, données attendues, données obtenues) ???? TESTS  ???
+  - Test unitaire
 
 
 ### 4. Sécurité et Veille 
