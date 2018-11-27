@@ -16,20 +16,12 @@ Société : Native Web, Agence de communication et développement web
 
     - Dresser la liste des livrables. 
 
-    - Pour cela, bien potasser le RC et le REAC. Et potasser les technos qui seront utilisées pendant le stage.
-
-***
-**Bonus :**
-
-Création d’une application mobile sous le **framework Ionic**.
-
-Si j'ai bien avancé sur le premier projet et que je le termine avant la fin de mon stage, je verrai la création d’une application mobile pour le compte d’une association, sous le framework Ionic.
+    ( Pour cela, bien potasser le RC et le REAC. Et potasser les technos qui seront utilisées pendant le stage. )
 
 ***
 
-L’application permettra la création d’évènement et d’utilisateur et enverra des notifications push lorsqu’un nouvel événement sera publié.
 
-**Le dossier de projet de stage respecte ce plan type** :
+### Le dossier de projet de stage respecte ce plan type du RC:
 1. Liste des compétences du référentiel qui sont couvertes par le projet
 2. Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 à 250 mots, ou environ 1200 caractères espaces non compris
 3. Cahier des charges, expression des besoins, ou spécifications fonctionnelles du projet
