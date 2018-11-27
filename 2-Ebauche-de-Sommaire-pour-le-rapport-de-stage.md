@@ -36,7 +36,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
 
 ### 4. Sécurité et Veille 
-  - **4.1** Description de la veille, effectuée durant le projet, sur les vulnérabilités de sécurité
+  - **4.1** Description de la veille, effectuée durant le projet, sur les vulnérabilités de sécurité concernant le projet et les améliorations trouvées / apportées...
 
 ### 5. Description d'une recherche sur un site anglophone
 
