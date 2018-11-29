@@ -19,6 +19,7 @@
 - Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
 - Mettre en place Google Analytics 
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
+- Tests unitaires ?
 
 
 ## 2 Développer la partie back-end d’une application web ou web mobile en intégrant les recommandations de sécurité
