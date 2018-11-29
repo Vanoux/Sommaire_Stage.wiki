@@ -59,7 +59,7 @@ Description de la veille, effectuée durant le projet, sur les vulnérabilités 
  - **5.2** Extrait du site anglophone, utilisé dans le cadre de la recherche décrite précédemment, accompagné de la traduction en français effectuée par le candidat sans traducteur automatique (environ 750 signes).
 
 ### 6. Conclusion
-Satisfactions et difficultés rencontrées
+Satisfactions et difficultés rencontrées / Remerciements
 
 ### 7. Références
 Tout les sites / livres / articles etc... qui ont servi pour la documentation et la réalisation du projet
