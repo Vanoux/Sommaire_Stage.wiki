@@ -3,6 +3,8 @@
 **Refonte d’un site vitrine en site dynamique sous Symfony 3.4** 
   [Site à refondre pendant le stage](https://sophrologue-labat.fr/index.html)
 
+Création d'un blog et d'une connexion ainsi que d'une interface administrateur pour que le client puisse gérer ses articles de blog, consulter les statistiques de Google analytics et modifier ses informations de connexion.
+
 Pour ce projet, je commencerais par rencontrer le client et faire le point avec lui concernant ses besoins.
 
 Les missions qui me seront confiées : 
