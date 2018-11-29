@@ -31,11 +31,9 @@
 - Mettre en place les Controllers Symfony permettant l’ajout, l’édition et la suppression des articles en base de données
 - Mettre en place les Controllers Symfony permettant la modification du mot de passe et l'identifiant de l'utilisateur en base de données
 
-
 ### 7. Développer la partie back-end d’une application web ou web mobile
 - Voir création base de donnée
 - Voir composants d'accès aux données
 - Test Unitaires des composants d'accès aux données
-- Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
-- Mettre en place Google Analytics ?
+
 
