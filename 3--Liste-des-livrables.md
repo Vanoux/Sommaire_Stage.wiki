@@ -1,8 +1,8 @@
 ### Livrable pour la présentation à la certification
 * Résumé du projet (10 jours avant la présentation)
 * Rapport de projet ( 1 jour avant la présentation )
-* Dossier professionnel ( Pour la présentation ?)
-* Support de présentation ( Pour la présentation )
+* Dossier professionnel ( Jour de la présentation ?)
+* Support de présentation ( Jour de la présentation )
 
 
 ### Livrable pour l'entreprise
