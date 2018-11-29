@@ -31,13 +31,13 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
     - _Référencement naturel / Google analytics_
     - _Bonnes pratiques mises en place_
     - _Création d'une interface dynamique (blog) en accord avec le cahier des charges / la conception_ 
-    - _Création d'une interface admin (publication d'articles et consultation des statistiques de Google Analytics)_
+    - _Création d'une interface admin avec connexion (publication d'articles et consultation des statistiques de Google Analytics)_
     - _Sécurisation de l'interface utilisateur / règles de sécurité respectées_ 
 
   - **3.1.3** Partie Back-end du site en intégrant les recommandations de sécurité
     - _Extrait de codes commenté_
     - _Création de la base de donnée avec MySql_
-    - _Développer les Composants d’accès aux données pour pouvoir les afficher et les mettre à jour dans le site avec Symfony._
+    - _Développer les Composants d’accès aux données pour pouvoir les afficher, les mettre à jour et se connecter dans le site avec Symfony._
     - _Les composants d’accès aux données suivent les recommandations de règles de sécurités fonctionnelles_
   
 
