@@ -43,6 +43,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 
 - **3.2** Présentation du jeu d’essai élaboré par le candidat de la fonctionnalité la plus représentative (données en entrée, données attendues, données obtenues) 
   - _Extrait Tests unitaires avec PHP Unit_
+  - _Dossier de tests unitaires
 
 
 ### 4. Sécurité et Veille 
