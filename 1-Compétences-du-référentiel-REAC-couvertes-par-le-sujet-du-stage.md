@@ -33,6 +33,8 @@
 
 
 ### 7. Développer la partie back-end d’une application web ou web mobile
+- CF création base de donnée
+- CF composants d'accès aux données
 - Test Unitaires des composants d'accès aux données
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
 - Mettre en place Google Analytics ?
