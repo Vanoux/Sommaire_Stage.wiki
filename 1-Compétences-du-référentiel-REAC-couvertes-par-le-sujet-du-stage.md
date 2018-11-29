@@ -34,6 +34,6 @@
 ### 7. Développer la partie back-end d’une application web ou web mobile
 - Voir création base de donnée
 - Voir composants d'accès aux données
-- Test Unitaires des composants d'accès aux données
+- Test Unitaires 
 
 
