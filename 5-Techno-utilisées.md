@@ -15,6 +15,7 @@
 
 ### Back
 - MySql
+- PHP Symfony
 - Doctrine ORM Symfony
 - PHP Unit 
 - API Google Analytics ?
