@@ -4,7 +4,7 @@
 - Cahier des Charges ( RDV client pour l'expression des besoins ou spécifications fonctionnelles du projet)
 - Maquetter avec Adobe PhotoShop ou autre outil (Ce servir du design actuel et lui redonner une jeunesse) => autres choix outils : Figma / MarvelApp ...
 - Conception des diagrammes de cas d'utilisation et de classe
-- Maquetter la base de donnée
+- Modélisation de la base de donnée
 
 
 ### 2. Réaliser une interface utilisateur web statique et adaptable
@@ -18,7 +18,7 @@
 - Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
 - Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
 - Mettre en place Google Analytics 
-- Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image ?
+- Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image
 
 
 ## 2 Développer la partie back-end d’une application web ou web mobile en intégrant les recommandations de sécurité
