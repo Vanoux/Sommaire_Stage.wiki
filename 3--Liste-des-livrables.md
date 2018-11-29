@@ -9,7 +9,7 @@
 * Kanban / Journal de bord ?
 * Repo github
 * Cahier des charges
-* Maquettes (Wireframes)
+* Maquettes (Zoning / Wireframes)
 * Documents de conception / modélisation (Diagrammes UML...)
 * Script de création de BDD + jeux de données
 * Dossier de conception & spécifications techniques du projet pour le front et back-end
