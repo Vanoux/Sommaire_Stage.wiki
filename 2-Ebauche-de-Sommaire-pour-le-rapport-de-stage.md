@@ -61,5 +61,6 @@ Description de la veille, effectuée durant le projet, sur les vulnérabilités 
 Satisfactions et difficultés rencontrées
 
 ### 7. Références
+Tout les sites / livres / articles etc... qui ont servi pour la documentation et la réalisation du projet
 
 ### 8. Annexes
