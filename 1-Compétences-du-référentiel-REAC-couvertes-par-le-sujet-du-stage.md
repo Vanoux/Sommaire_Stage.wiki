@@ -17,7 +17,7 @@
 - Mettre en place une interface de gestion de contenu pour le client (ajouter de façon dynamique du contenu). 
 - Il aura aussi la possibilité de modifier son mot de passe et son identifiant.
 - Mettre en place un dashboard pour l'admin où sera consultable les statistiques de Google Analytics 
-- Mettre en place Google Analytics 
+- Mettre en place Google Analytics pour analyser le trafic sur le site
 - Le client devra pouvoir publier des articles depuis son smartphone avec l’upload de fichier image
 
 
@@ -35,5 +35,5 @@
 - Voir création base de donnée
 - Voir composants d'accès aux données
 - Test Unitaires 
-- API Google Analytics
+- API Google Analytics pour la création de rapports
 
