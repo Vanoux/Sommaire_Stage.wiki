@@ -4,7 +4,7 @@
 
 Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 à 250 mots, ou environ 1200 caractères espaces non compris :
 - **1.1** Liste des compétences du référentiel qui sont couvertes par le projet : [Compétences REAC couvertes par le projet](https://github.com/Vanoux/Sommaire_Stage/wiki/1-Comp%C3%A9tences-du-r%C3%A9f%C3%A9rentiel-REAC-couvertes-par-le-sujet-du-stage)
-- **1.2** Présentation de l'entreprise _(Exemple : L'équipe / Lieu / Ressources fournies par l'entreprise ou Contraintes...)_ 
+- **1.2** Présentation de l'entreprise _(Exemple : historique/ L'équipe / Lieu / Ressources fournies par l'entreprise ou Contraintes...)_ 
 - **1.3** Présentation du sujet de stage _(Exemple : Sujet & besoin du client)_ [Sujet du stage chez Native Web](https://github.com/Vanoux/Sommaire_Stage/wiki/4-Sujet-de-stage-Native-Web)
 
 ### 2. Conception du site
@@ -26,10 +26,10 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
     - _Extrait de codes commenté_
     - _Extrait du rendu adaptable au contexte mobile avec un framework Css_
     - _Référencement naturel / Google analytics_
-    - _Bonnes pratiques _
+    - _Bonnes pratiques mises en place_
     - _Création d'une interface dynamique (blog) en accord avec le cahier des charges / la conception_ 
     - _Création d'une interface admin (publication d'articles et consultation des statistiques de Google Analytics)_
-    - _Sécurisation de l'interface utilisateur / règles de sécurité respectées et bonne pratiques mis en place_ 
+    - _Sécurisation de l'interface utilisateur / règles de sécurité respectées_ 
 
   - Partie Back-end du site 
     - _Extrait de codes commenté_
