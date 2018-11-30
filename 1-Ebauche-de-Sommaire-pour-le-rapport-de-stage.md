@@ -6,6 +6,7 @@ Résumé du projet en français d’une longueur d’environ 20 lignes soit 200 
 - **1.1** Liste des compétences du référentiel qui sont couvertes par le projet : [Compétences REAC couvertes par le projet](https://github.com/Vanoux/Sommaire_Stage/wiki/1-Comp%C3%A9tences-du-r%C3%A9f%C3%A9rentiel-REAC-couvertes-par-le-sujet-du-stage)
 - **1.2** Présentation de l'entreprise _(Exemple : Historique / L'équipe / Lieu / Contexte / Ressources fournies par l'entreprise ou Contraintes...)_ 
 - **1.3** Présentation du sujet de stage _(Exemple : Sujet & besoin du client)_ [Sujet du stage chez Native Web](https://github.com/Vanoux/Sommaire_Stage/wiki/4-Sujet-de-stage-Native-Web)
+- **1.4** Remerciements
 
 ### 2. Conception du site
 - **2.1** Méthodologie : Kanban / Pokrex / Repo github _(Outils de gestion de version et collaboratif)_
@@ -59,7 +60,7 @@ Description de la veille, effectuée durant le projet, sur les vulnérabilités 
  - **5.2** Extrait du site anglophone, utilisé dans le cadre de la recherche décrite précédemment, accompagné de la traduction en français effectuée par le candidat sans traducteur automatique (environ 750 signes).
 
 ### 6. Conclusion
-Satisfactions et difficultés rencontrées / Remerciements
+Satisfactions et difficultés rencontrées 
 
 ### 7. Références
 Tout les sites / livres / articles etc... qui ont servi pour la documentation et la réalisation du projet
