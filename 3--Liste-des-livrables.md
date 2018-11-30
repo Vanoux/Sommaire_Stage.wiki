@@ -6,7 +6,7 @@
 
 
 ### Livrable pour l'entreprise
-* Kanban / Journal de bord ?
+* Kanban 
 * Repo github
 * Cahier des charges
 * Maquettes (Zoning / Wireframes)
