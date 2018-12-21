@@ -11,11 +11,10 @@
 - Template Twig Symfony 
 - Bootstrap ou Materialize ? (CSS) 
 - Javascript
-- Google analytics
 
 ### Back
 - MySql
 - PHP Symfony
 - Doctrine ORM Symfony
 - PHP Unit 
-- API Google Analytics ?
+- API Google Analytics 
