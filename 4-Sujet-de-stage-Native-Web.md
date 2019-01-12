@@ -12,12 +12,12 @@ Les missions qui me seront confiées :
 **Conception** : 
 
 - Cahier des charges
-- Wireframes 
+- Wireframes / Maquettes graphiques
 - Diagrammes UML / BDD
 
 **Front** : 
 
-- Ce servir du design actuel et lui redonner une jeunesse. Pour cela, j'utiliserais Adobe Photoshop pour réaliser des maquettes. Le chef de projet se chargera ensuite de les faire valider auprès du client.
+- Ce servir du design actuel et lui redonner une jeunesse. Pour cela, j'utiliserais Adobe Photoshop (ou Figma) pour réaliser des maquettes. Le chef de projet se chargera ensuite de les faire valider auprès du client.
 		
 - Réalisation de l’interface front end en utilisant les langages Html, Css, et Javascript. 
 
@@ -47,7 +47,7 @@ Faire en sorte à ce que le site soit sécurisé. (ex : un utilisateur non conne
 
 
 ***
-**Bonus :**
+**Bonus ++ :**
 
 Participation à un projet utilisant **Prestashop**
 
