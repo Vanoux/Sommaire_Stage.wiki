@@ -19,3 +19,9 @@
 - PHP Unit 
 - API Google Analytics
 - API Google Map
+
+### Gestion du projet 
+- Google Drive / Agenda
+- Kanban Trello
+- Repo Github
+- Channel Discord
