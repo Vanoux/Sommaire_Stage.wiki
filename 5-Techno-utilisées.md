@@ -1,5 +1,5 @@
 # Techno utilisées
-## PHP Symfony 3.4 ou 4
+## PHP Symfony 4
 
 ### Maquettes 
 - Adobe Photoshop ou autres outils tel que MarvelApp / Figma ...  (_Pour les wireframes_)
@@ -9,12 +9,13 @@
 ### Front
 - Html5
 - Template Twig Symfony 
-- Bootstrap ou Materialize ? (CSS) 
-- Javascript
+- Bootstrap CSS 
+- Javascript / Jquery
 
 ### Back
 - MySql
 - PHP Symfony
 - Doctrine ORM Symfony
 - PHP Unit 
-- API Google Analytics 
+- API Google Analytics
+- API Google Map
